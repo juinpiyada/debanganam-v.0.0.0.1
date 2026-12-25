@@ -657,6 +657,92 @@
         </div>
       </div>
     </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-16 md:py-24 bg-[#F9FBF9]">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal">
+          <span class="inline-block px-4 py-1.5 bg-[#A8D5BA]/20 text-[#2E5C42] font-semibold text-sm rounded-full mb-3">Frequently Asked Questions</span>
+          <h2 class="text-3xl md:text-4xl font-bold text-[#333333]">Common Questions About Debanganam</h2>
+          <p class="text-gray-600 mt-3 max-w-2xl mx-auto">Everything families need to know about our care units, medical support, admissions, and daily life.</p>
+        </div>
+
+        <div class="space-y-4">
+          <?php
+          $faqs = [
+            [
+              "q" => "What care units and services do you offer at Debanganam Old Age Home?",
+              "a" => "We offer Assisted Living / Elderly Care, a Care Unit, and a Special Care Unit for bedridden or post-operative seniors. Depending on the unit, support includes 24/7 sharing aya and nursing care, meals, lodging, laundry, doctor consultations, saline, Ryles tube care, bedsore dressing, and medical equipment support."
+            ],
+            [
+              "q" => "Do you accept bedridden, post-operative, or specially abled seniors?",
+              "a" => "Yes. Our team specializes in dedicated care for bedridden elders, post-operative recovery, and mentally or physically challenged individuals, with over 14 years of experience and 105+ families served."
+            ],
+            [
+              "q" => "What medical equipment and diagnostics are available on-site?",
+              "a" => "We support essential care with oxygen, nebulizers, oximeters, BP monitors, air mattresses and medical beds (in the Special Care Unit), and at-bed blood test facilities."
+            ],
+            [
+              "q" => "How quickly can a resident reach a hospital in an emergency?",
+              "a" => "We provide ambulance support and coordinate access to nearby hospitals within 15 minutes when escalation is required."
+            ],
+            [
+              "q" => "What is included in Assisted Living and the female dormitory?",
+              "a" => "Our Assisted Living and female dormitory setup includes food, lodging, laundry, bed, cabinet, TV, and common attendance. Medical expenses are billed separately."
+            ],
+            [
+              "q" => "How are medical expenses and pricing handled?",
+              "a" => "Because every senior's health needs differ, exact pricing is shared after assessment. Core lodging and basic care are separated from extra medical expenses such as specialized treatments, diagnostics, or consumables."
+            ],
+            [
+              "q" => "Which areas do you serve around Kolkata and South 24 Parganas?",
+              "a" => "We serve families from Sonarpur, Garia, Narendrapur, Kamalgazi, Jadavpur, Dhakuria, Tollygunge, Baghajatin, Baruipur, South 24 Parganas, Ultadanga, and Sealdah/Raja Bazar and from anywhere."
+            ],
+            [
+              "q" => "How can families enquire about admission or urgent placement?",
+              "a" => 'You can call us directly at <a href="tel:+917605869720" class="text-[#E53935] font-semibold hover:underline">076058 69720</a> or message us on WhatsApp (<a href="https://wa.me/7605869720" target="_blank" rel="noopener noreferrer" class="text-[#2E5C42] font-semibold hover:underline">https://wa.me/7605869720</a>) anytime, as our team operates 24 hours a day.'
+            ],
+            [
+              "q" => "What should we prepare before scheduling a visit or admission?",
+              "a" => "Bring recent prescriptions, discharge summaries, diagnostic reports, and a list of current medications or dietary restrictions so our care team can recommend the right unit."
+            ],
+            [
+              "q" => "Can care transition between units if my parent's health changes?",
+              "a" => "Yes. Residents can be evaluated for movement between Assisted Living, the Care Unit, and the Special Care Unit as their mobility or medical needs evolve."
+            ],
+            [
+              "q" => "Do you provide personalized updates for relatives living far away or abroad?",
+              "a" => "Yes—contact our care desk via phone or WhatsApp to coordinate check-ins, care updates, and visit arrangements with the duty team."
+            ]
+          ];
+          foreach ($faqs as $idx => $item):
+          ?>
+          <details class="group bg-white rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow" <?php echo $idx === 0 ? 'open' : ''; ?>>
+            <summary class="flex items-center justify-between cursor-pointer p-5 md:p-6 font-semibold text-[#333333] text-base md:text-lg list-none">
+              <span><?php echo $item['q']; ?></span>
+              <span class="ml-4 flex-shrink-0 w-8 h-8 rounded-full bg-[#A8D5BA]/20 text-[#2E5C42] flex items-center justify-center transition-transform duration-200 group-open:rotate-180">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </span>
+            </summary>
+            <div class="px-5 md:px-6 pb-5 md:pb-6 text-gray-600 leading-relaxed border-t border-gray-50 pt-4">
+              <?php echo $item['a']; ?>
+            </div>
+          </details>
+          <?php endforeach; ?>
+        </div>
+
+        <div class="text-center mt-10">
+          <a href="faq" class="inline-flex items-center gap-2 px-6 py-3 bg-[#A8D5BA] text-[#333333] font-semibold rounded-xl hover:bg-[#95c7a8] transition-colors shadow-sm">
+            View Full FAQ Page
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
 
 <?php include 'footer.php'; ?>

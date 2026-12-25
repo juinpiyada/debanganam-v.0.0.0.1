@@ -294,6 +294,7 @@
           <a href="facilities" class="<?php echo getNavClass('facilities', $current_page); ?>">Facilities</a>
           <a href="gallery" class="<?php echo getNavClass('gallery', $current_page); ?>">Gallery</a>
           <a href="admission" class="<?php echo getNavClass('admission', $current_page); ?>">Admission</a>
+          <a href="faq" class="<?php echo getNavClass('faq', $current_page); ?>">FAQ</a>
           <a href="contact" class="<?php echo getNavClass('contact', $current_page); ?>">Contact</a>
         </nav>
 
@@ -333,6 +334,7 @@
         <a href="facilities" class="<?php echo getMobileNavClass('facilities', $current_page); ?>">Facilities</a>
         <a href="gallery" class="<?php echo getMobileNavClass('gallery', $current_page); ?>">Gallery</a>
         <a href="admission" class="<?php echo getMobileNavClass('admission', $current_page); ?>">Admission</a>
+        <a href="faq" class="<?php echo getMobileNavClass('faq', $current_page); ?>">FAQ</a>
         <a href="contact" class="<?php echo getMobileNavClass('contact', $current_page); ?>">Contact</a>
         
         <div class="pt-6 border-t border-gray-100 flex flex-col space-y-4">
