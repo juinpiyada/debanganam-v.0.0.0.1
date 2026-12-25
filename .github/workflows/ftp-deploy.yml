@@ -19,7 +19,7 @@ jobs:
         with:
           server: ftp.debanganam.co.in
           username: deganui@debanganam.co.in
-          password: ${{ secrets.FTP_PASSWORD }}
+          password: Juin@786
           server-dir: ./
           exclude: |
             **/.git*
@@ -30,3 +30,4 @@ jobs:
             **/cgi-bin.zip
             **/push_update.ps1
             **/README.md
+
