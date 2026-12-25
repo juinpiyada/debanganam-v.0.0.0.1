@@ -1,29 +1,35 @@
+
 <?php include 'header.php'; ?>
 
   <!-- Main Content -->
   <main>
     <!-- Hero Section -->
-    <section class="min-h-screen hero-pattern relative overflow-hidden">
+    <section class="min-h-screen hero-pattern relative overflow-hidden flex items-center pt-24 md:pt-32">
       <!-- Decorative Elements -->
       <div class="absolute top-20 left-10 w-64 h-64 bg-[#A8D5BA]/20 rounded-full blur-3xl"></div>
       <div class="absolute bottom-20 right-10 w-96 h-96 bg-[#A8D5BA]/10 rounded-full blur-3xl"></div>
       
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 md:pt-36 pb-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
         <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
           <!-- Hero Content -->
           <div class="reveal text-center lg:text-left">
             <div class="inline-flex items-center px-4 py-2 bg-[#A8D5BA]/20 rounded-full mb-6">
               <span class="w-2 h-2 bg-[#A8D5BA] rounded-full mr-2"></span>
-              <span class="text-sm font-medium text-[#333333]">Trusted Elderly Care Since 2019</span>
+              <span class="text-sm font-medium text-[#333333]">Almost 13 Years of Service</span>
             </div>
             
             <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-              A Home Away From <span class="text-[#A8D5BA]">Home</span> For Your Loved Ones
+              Debanganam Old Age Home Caring for Your Loved Ones with <span class="text-[#A8D5BA]">Dignity and Compassion</span>
             </h1>
             
-            <p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-              Compassionate elderly care in Sonarpur, Kolkata. We provide 24/7 nursing support, comfortable living spaces, and a nurturing community for seniors.
+            <p class="text-lg md:text-xl text-gray-600 leading-relaxed mb-4 max-w-xl mx-auto lg:mx-0">
+              Trusted Old Age Home in Mission Pally, Sonarpur, Kolkata. We provide a safe, hygienic, and caring environment for elderly people with 24/7 support, medical care, and personal attention.
+              <br><br>
+              Our goal is to ensure dignity, comfort, and peace of mind for both residents and their families.
+            </p>
+            <p class="text-md font-bold text-[#A8D5BA] mb-8">
+              24/7 Nursing Care | Safe & Peaceful Environment | Medical Support Available
             </p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
@@ -44,12 +50,12 @@
             <!-- Trust Indicators -->
             <div class="mt-12 flex flex-wrap items-center justify-center lg:justify-start gap-8">
               <div class="text-center">
-                <span class="block text-3xl md:text-4xl font-bold text-[#333333]">7+</span>
+                <span class="block text-3xl md:text-4xl font-bold text-[#333333]">13</span>
                 <span class="text-sm text-gray-500">Years of Service</span>
               </div>
               <div class="w-px h-12 bg-gray-200 hidden sm:block"></div>
               <div class="text-center">
-                <span class="block text-3xl md:text-4xl font-bold text-[#333333]">500+</span>
+                <span class="block text-3xl md:text-4xl font-bold text-[#333333]">105+</span>
                 <span class="text-sm text-gray-500">Families Served</span>
               </div>
               <div class="w-px h-12 bg-gray-200 hidden sm:block"></div>
@@ -139,23 +145,28 @@
             
             <!-- Experience Badge -->
             <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-white rounded-2xl shadow-2xl p-6 text-center">
-              <span class="block text-4xl font-bold text-[#A8D5BA]">7+</span>
+              <span class="block text-4xl font-bold text-[#A8D5BA]">13</span>
               <span class="text-sm text-gray-600 font-medium">Years Experience</span>
             </div>
           </div>
           
           <!-- About Content -->
           <div class="reveal order-1 lg:order-2">
-            <span class="inline-block px-4 py-2 bg-[#A8D5BA]/20 text-[#333333] rounded-full text-sm font-medium mb-4">About Us</span>
+            <span class="inline-block px-4 py-2 bg-[#A8D5BA]/20 text-[#333333] rounded-full text-sm font-medium mb-4">Why Us?</span>
             <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
-              Providing Compassionate <span class="text-[#A8D5BA]">Elderly Care</span> Since 2019
+              Our Goal is to Ensure <span class="text-[#A8D5BA]">Dignity & Comfort</span>
             </h2>
             <p class="text-gray-600 leading-relaxed mb-6">
-              Debanganam Old Age Home is a trusted name in elderly care in Sonarpur, Kolkata. We understand that choosing a care home for your loved ones is a significant decision, and we strive to make it the right one.
+              Our goal is to ensure dignity, comfort, and peace of mind for both residents and their families.
             </p>
-            <p class="text-gray-600 leading-relaxed mb-8">
-              Our facility offers a warm, homely environment where seniors can live with dignity, comfort, and companionship. With 24/7 nursing care, nutritious meals, recreational activities, and personalized attention, we ensure every resident feels at home.
-            </p>
+            <div class="bg-[#A8D5BA]/10 p-6 rounded-2xl mb-8 border-l-4 border-[#A8D5BA]">
+              <h4 class="font-bold text-[#333333] mb-3">We specialize in:</h4>
+              <ul class="space-y-2 text-gray-600">
+                <li class="flex items-center gap-2"><span class="text-[#A8D5BA]">•</span> Bedridden patient care with dedicated support</li>
+                <li class="flex items-center gap-2"><span class="text-[#A8D5BA]">•</span> Post-operative care for elderly patients</li>
+                <li class="flex items-center gap-2"><span class="text-[#A8D5BA]">•</span> Care for mentally and physically challenged individuals</li>
+              </ul>
+            </div>
             
             <!-- Features List -->
             <div class="grid sm:grid-cols-2 gap-4 mb-8">
@@ -165,7 +176,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
                   </svg>
                 </div>
-                <span class="text-[#333333] font-medium">24/7 Nursing Support</span>
+                <span class="text-[#333333] font-medium">Experienced Aya & Nurse</span>
               </div>
               <div class="flex items-center space-x-3">
                 <div class="w-10 h-10 bg-[#A8D5BA]/20 rounded-full flex items-center justify-center flex-shrink-0">
@@ -173,7 +184,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
                   </svg>
                 </div>
-                <span class="text-[#333333] font-medium">Homely Environment</span>
+                <span class="text-[#333333] font-medium">Regular Medical Monitoring</span>
               </div>
               <div class="flex items-center space-x-3">
                 <div class="w-10 h-10 bg-[#A8D5BA]/20 rounded-full flex items-center justify-center flex-shrink-0">
@@ -181,7 +192,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
                   </svg>
                 </div>
-                <span class="text-[#333333] font-medium">Nutritious Meals</span>
+                <span class="text-[#333333] font-medium">Healthy & Hygienic Food</span>
               </div>
               <div class="flex items-center space-x-3">
                 <div class="w-10 h-10 bg-[#A8D5BA]/20 rounded-full flex items-center justify-center flex-shrink-0">
@@ -189,7 +200,7 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
                   </svg>
                 </div>
-                <span class="text-[#333333] font-medium">Regular Health Checkups</span>
+                <span class="text-[#333333] font-medium">Safe & Peaceful Environment</span>
               </div>
             </div>
             
@@ -205,187 +216,124 @@
     </section>
 
     <!-- Services Section -->
-    <section id="services" class="py-20 md:py-28">
+    <section id="services" class="relative py-20 md:py-28 overflow-hidden bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center mb-16 reveal">
-          <span class="inline-block px-4 py-2 bg-[#A8D5BA]/20 text-[#333333] rounded-full text-sm font-medium mb-4">Our Services</span>
-          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
-            Comprehensive <span class="text-[#A8D5BA]">Elderly Care Services</span>
-          </h2>
-          <p class="text-gray-600 max-w-2xl mx-auto">
-            We offer a complete range of services designed to ensure the physical, emotional, and social well-being of our residents.
-          </p>
-        </div>
-        
-        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
-          
-          <!-- Service Card 1 -->
-          <div class="reveal service-card bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group">
-            <div class="service-icon w-16 h-16 bg-[#A8D5BA]/20 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300">
-              <svg class="w-8 h-8 text-[#A8D5BA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
-              </svg>
+        <div class="flex flex-col lg:flex-row gap-16 items-center">
+          <!-- Text Content -->
+          <div class="lg:w-1/2 reveal">
+            <div class="inline-flex items-center px-4 py-2 bg-[#A8D5BA]/20 rounded-full mb-6 border border-[#A8D5BA]/30">
+              <span class="text-sm font-semibold text-[#333333] tracking-wide uppercase">Our Expertise</span>
             </div>
-            <h3 class="text-xl font-bold mb-3 group-hover:text-[#A8D5BA] transition-colors">24/7 Nursing Care</h3>
-            <p class="text-gray-600 leading-relaxed">
-              Round-the-clock medical support from trained nurses ensuring immediate attention to all health needs of residents.
-            </p>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold text-[#333333] mb-8">
+              Our <span class="text-[#A8D5BA]">Services</span>
+            </h2>
+            <div class="bg-gray-50 border border-gray-100 rounded-3xl p-6 md:p-8 shadow-sm">
+              <p class="text-xl md:text-2xl text-gray-700 font-medium mb-6 leading-relaxed">
+                At Debanganam Old Age Home, we provide a wide range of elderly care services:
+              </p>
+              <ul class="list-disc list-inside space-y-3 text-lg text-gray-700 mb-8 marker:text-[#E53935]">
+                <li>Bedridden Patient Care</li>
+                <li>24/7 Nursing Support</li>
+                <li>Assisted Living</li>
+                <li>Post-Operative Care</li>
+                <li>Senior Citizen Accommodation</li>
+                <li>Medical monitoring and emergency support</li>
+              </ul>
+              <p class="text-lg text-gray-800 font-medium">
+                Our team ensures that every resident receives proper care and attention based on their needs.
+              </p>
+            </div>
           </div>
           
-          <!-- Service Card 2 -->
-          <div class="reveal service-card bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group">
-            <div class="service-icon w-16 h-16 bg-[#A8D5BA]/20 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300">
-              <svg class="w-8 h-8 text-[#A8D5BA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
-              </svg>
+          <!-- Hero Image -->
+          <div class="lg:w-1/2 reveal">
+            <div class="relative w-full lg:max-w-lg mx-auto">
+              <div class="relative rounded-[2.5rem] shadow-2xl overflow-hidden bg-white p-4 sm:p-6">
+                <img src="img/img-8.jpeg" alt="Elderly care services at Debanganam" class="w-full h-auto object-contain rounded-2xl">
+              </div>
+              <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-xl flex items-center gap-4 border border-gray-50">
+                <div class="w-12 h-12 bg-[#E53935] rounded-full flex items-center justify-center text-white">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+                </div>
+                <span class="font-bold text-[#333333]">Compassionate Care</span>
+              </div>
             </div>
-            <h3 class="text-xl font-bold mb-3 group-hover:text-[#A8D5BA] transition-colors">Comfortable Accommodation</h3>
-            <p class="text-gray-600 leading-relaxed">
-              Clean, well-ventilated rooms with attached bathrooms, comfortable bedding, and personalized living spaces.
-            </p>
-          </div>
-          
-          <!-- Service Card 3 -->
-          <div class="reveal service-card bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group">
-            <div class="service-icon w-16 h-16 bg-[#A8D5BA]/20 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300">
-              <svg class="w-8 h-8 text-[#A8D5BA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold mb-3 group-hover:text-[#A8D5BA] transition-colors">Nutritious Meals</h3>
-            <p class="text-gray-600 leading-relaxed">
-              Hygienically prepared, balanced meals catering to dietary requirements and health conditions of residents.
-            </p>
-          </div>
-          
-          <!-- Service Card 4 -->
-          <div class="reveal service-card bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group">
-            <div class="service-icon w-16 h-16 bg-[#A8D5BA]/20 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300">
-              <svg class="w-8 h-8 text-[#A8D5BA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold mb-3 group-hover:text-[#A8D5BA] transition-colors">Recreational Activities</h3>
-            <p class="text-gray-600 leading-relaxed">
-              Daily activities including yoga, music, games, and social gatherings to keep residents engaged and happy.
-            </p>
-          </div>
-          
-          <!-- Service Card 5 -->
-          <div class="reveal service-card bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group">
-            <div class="service-icon w-16 h-16 bg-[#A8D5BA]/20 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300">
-              <svg class="w-8 h-8 text-[#A8D5BA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold mb-3 group-hover:text-[#A8D5BA] transition-colors">Medical Assistance</h3>
-            <p class="text-gray-600 leading-relaxed">
-              Regular health checkups, medication management, and coordination with hospitals for specialized care.
-            </p>
-          </div>
-          
-          <!-- Service Card 6 -->
-          <div class="reveal service-card bg-white rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 group">
-            <div class="service-icon w-16 h-16 bg-[#A8D5BA]/20 rounded-2xl flex items-center justify-center mb-6 transition-transform duration-300">
-              <svg class="w-8 h-8 text-[#A8D5BA]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-              </svg>
-            </div>
-            <h3 class="text-xl font-bold mb-3 group-hover:text-[#A8D5BA] transition-colors">Personal Care</h3>
-            <p class="text-gray-600 leading-relaxed">
-              Assistance with daily activities like bathing, grooming, and mobility support with dignity and respect.
-            </p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Facilities Section -->
-    <section id="facilities" class="py-20 md:py-28 bg-[#A8D5BA]/10">
+    <section id="facilities" class="relative py-20 md:py-28 overflow-hidden bg-gray-50">
+      <div class="absolute top-0 right-0 w-1/3 h-full bg-[#A8D5BA]/5 rounded-l-[10rem] -z-10"></div>
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div class="text-center mb-16 reveal">
-          <span class="inline-block px-4 py-2 bg-[#A8D5BA]/30 text-[#333333] rounded-full text-sm font-medium mb-4">Our Facilities</span>
-          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
-            Modern Facilities for <span class="text-[#A8D5BA]">Comfortable Living</span>
-          </h2>
-          <p class="text-gray-600 max-w-2xl mx-auto">
-            Our facility is designed to provide a safe, comfortable, and homely environment for all our residents.
-          </p>
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <div class="reveal">
+            <div class="inline-flex items-center px-4 py-2 bg-white rounded-full shadow-sm mb-6 border border-gray-100">
+              <span class="w-2 h-2 bg-[#E53935] rounded-full mr-3 animate-pulse"></span>
+              <span class="text-sm font-bold text-[#333333] uppercase tracking-wider">World-Class Infrastructure</span>
+            </div>
+            <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#333333] mb-8 leading-tight">
+              Our <span class="text-[#A8D5BA]">Facilities</span>
+            </h2>
+            <div class="bg-white border border-gray-100 rounded-3xl p-6 md:p-8 shadow-md mb-10">
+              <p class="text-xl md:text-2xl text-gray-800 leading-relaxed mb-6 font-medium">
+                We provide modern and essential facilities for senior citizens:
+              </p>
+              <ul class="list-disc list-inside space-y-3 text-lg text-gray-700 marker:text-[#A8D5BA]">
+                <li>Oxygen support</li>
+                <li>Nebulizer</li>
+                <li>Oximeter</li>
+                <li>Blood Pressure monitoring</li>
+                <li>At-bed blood test facility</li>
+                <li>Ambulance support</li>
+                <li>Nearby hospital within 15 minutes</li>
+                <li>Live video call facility for family members</li>
+              </ul>
+            </div>
+            <div class="flex flex-wrap gap-4">
+              <a href="#admission" class="px-8 py-4 bg-[#E53935] text-white font-bold rounded-2xl shadow-xl hover:scale-105 transition-transform">Book a Tour</a>
+              <a href="tel:+917605869720" class="px-8 py-4 bg-white text-[#333333] font-bold rounded-2xl shadow-lg border border-gray-100 hover:bg-gray-50 transition-all">Call for Details</a>
+            </div>
+          </div>
+          <div class="reveal relative w-full lg:max-w-lg mx-auto">
+            <div class="relative rounded-[2.5rem] overflow-hidden shadow-2xl">
+              <img src="img/img-9.jpeg" alt="Facilities Overview" class="w-full h-auto object-cover">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent"></div>
+            </div>
+            <!-- Floating Badge -->
+            <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-2xl flex items-center gap-4 reveal" style="transition-delay: 0.3s;">
+              <div class="w-12 h-12 bg-[#A8D5BA] rounded-2xl flex items-center justify-center text-white">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+              </div>
+              <div>
+                <span class="block font-bold text-[#333333]">Safe & Secure</span>
+                <span class="text-xs text-gray-500 uppercase tracking-tighter">Verified Facility</span>
+              </div>
+            </div>
+          </div>
         </div>
-        
-        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <!-- Facility Item -->
-          <div class="reveal bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow text-center">
-            <div class="w-14 h-14 bg-[#A8D5BA] rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.111 16.404a5.5 5.5 0 017.778 0M12 20h.01m-7.08-7.071c3.904-3.905 10.236-3.905 14.141 0M1.394 9.393c5.857-5.857 15.355-5.857 21.213 0"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-lg mb-2">WiFi Connectivity</h3>
-            <p class="text-gray-600 text-sm">Stay connected with family through video calls</p>
-          </div>
-          
-
-          
-          <!-- Facility Item -->
-          <div class="reveal bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow text-center">
-            <div class="w-14 h-14 bg-[#A8D5BA] rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-lg mb-2">Garden Area</h3>
-            <p class="text-gray-600 text-sm">Peaceful outdoor space for relaxation</p>
-          </div>
-          
-          <!-- Facility Item -->
-          <div class="reveal bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow text-center">
-            <div class="w-14 h-14 bg-[#A8D5BA] rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-lg mb-2">Prayer Room</h3>
-            <p class="text-gray-600 text-sm">Spiritual space for all religions</p>
-          </div>
-          
-          <!-- Facility Item -->
-          <div class="reveal bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow text-center">
-            <div class="w-14 h-14 bg-[#A8D5BA] rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-lg mb-2">Affordable Pricing</h3>
-            <p class="text-gray-600 text-sm">Quality care at reasonable costs</p>
-          </div>
-          
-          <!-- Facility Item -->
-          <div class="reveal bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow text-center">
-            <div class="w-14 h-14 bg-[#A8D5BA] rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-lg mb-2">Power Backup</h3>
-            <p class="text-gray-600 text-sm">Uninterrupted electricity supply</p>
-          </div>
-          
-
-          
-          <!-- Facility Item -->
-          <div class="reveal bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow text-center">
-            <div class="w-14 h-14 bg-[#A8D5BA] rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"/>
-              </svg>
-            </div>
-            <h3 class="font-bold text-lg mb-2">Easy Visit Access</h3>
-            <p class="text-gray-600 text-sm">Flexible visiting hours for families</p>
-          </div>
+      </div>
+    </section>
+    
+    <!-- Video Section -->
+    <section id="video-tour" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12 reveal">
+          <span class="inline-block px-4 py-2 bg-[#A8D5BA]/20 text-[#333333] rounded-full text-sm font-medium mb-4">Video Tour</span>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            Take a Virtual Tour of <span class="text-[#A8D5BA]">Debanganam</span>
+          </h2>
+        </div>
+        <div class="reveal max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-2xl relative aspect-video">
+          <iframe 
+            class="absolute top-0 left-0 w-full h-full"
+            src="https://www.youtube.com/embed/u5DLGXbHWzE" 
+            title="Debanganam Old Age Home Video Tour" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+          </iframe>
         </div>
       </div>
     </section>
@@ -557,6 +505,26 @@
       </div>
     </section>
 
+    <!-- Google Reviews Section -->
+    <section id="reviews" class="py-20 md:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <span class="inline-block px-4 py-2 bg-[#A8D5BA]/20 text-[#333333] rounded-full text-sm font-medium mb-4">Google Reviews</span>
+          <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6">
+            Real Reviews From <span class="text-[#A8D5BA]">Our Families</span>
+          </h2>
+          <p class="text-gray-600 max-w-2xl mx-auto">
+            Read verified feedback and experiences directly from Google Reviews.
+          </p>
+        </div>
+        <div class="reveal">
+          <!-- Elfsight Google Reviews | Untitled Google Reviews -->
+          <script src="https://elfsightcdn.com/platform.js" async></script>
+          <div class="elfsight-app-dbe74f2a-d14b-44b3-8ebf-ef68d481c824" data-elfsight-app-lazy></div>
+        </div>
+      </div>
+    </section>
+
     <!-- Admission CTA Section -->
     <section id="admission" class="py-20 md:py-28 bg-[#A8D5BA] relative overflow-hidden">
       <!-- Decorative Elements -->
@@ -596,7 +564,7 @@
           
           <div class="reveal bg-white rounded-3xl p-8 shadow-2xl">
             <h3 class="text-2xl font-bold mb-6 text-center text-[#333333]">Enquire Now</h3>
-            <form id="admission-form" class="space-y-5">
+            <form id="admission-form" class="space-y-5" onsubmit="event.preventDefault(); window.open('https://wa.me/917605869720?text=Hi, I would like to inquire about admission. Name: ' + document.getElementById('name').value + ', Phone: ' + document.getElementById('phone').value + ', Message: ' + document.getElementById('message').value, '_blank');">
               <div>
                 <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Your Name</label>
                 <input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#A8D5BA] focus:ring-2 focus:ring-[#A8D5BA]/20 outline-none transition-all" placeholder="Enter your name">
@@ -610,10 +578,10 @@
                 <textarea id="message" name="message" rows="3" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-[#A8D5BA] focus:ring-2 focus:ring-[#A8D5BA]/20 outline-none transition-all resize-none" placeholder="Tell us about your requirements"></textarea>
               </div>
               <button type="submit" class="w-full px-8 py-4 bg-[#E53935] text-white font-semibold rounded-xl shadow-lg hover:shadow-xl hover:scale-[1.02] transition-all duration-300">
-                Submit Enquiry
+                Send via WhatsApp
               </button>
             </form>
-            <p class="text-center text-sm text-gray-500 mt-4">We will call you back within 24 hours</p>
+            <p class="text-center text-sm text-gray-500 mt-4">We recommend visiting our home before final decision. We will call you back within 24 hours.</p>
           </div>
         </div>
       </div>
@@ -668,8 +636,9 @@
               </svg>
             </div>
             <h3 class="text-xl font-bold mb-3">Location</h3>
-            <p class="text-gray-600 font-medium">Sonarpur, Kolkata</p>
-            <p class="text-gray-500 text-sm mt-2">West Bengal, India</p>
+            <p class="text-gray-600 font-medium">Bank Plot, Mission Pally</p>
+            <p class="text-gray-500 text-sm mt-2">Sonarpur, Kolkata, West Bengal 700150</p>
+            <a href="https://maps.google.com/?q=Debanganam+Old+Age+Home+Sonarpur+Kolkata" target="_blank" class="text-[#A8D5BA] font-bold mt-2 block text-sm hover:underline">Google Map</a>
           </div>
         </div>
         

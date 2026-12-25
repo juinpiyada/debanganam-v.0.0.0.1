@@ -5,7 +5,7 @@
 ?>
 
   <!-- Admission Hero Section -->
-  <section class="py-20 md:py-32 bg-white relative overflow-hidden">
+  <section class="pt-24 md:pt-32 pb-16 md:pb-24 bg-white relative overflow-hidden">
     <div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none">
       <svg width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">
         <path d="M0 0 L100 100 L0 100 Z" fill="#A8D5BA"/>

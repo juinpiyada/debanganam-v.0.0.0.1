@@ -1,5 +1,25 @@
 <?php 
   $current_page = basename($_SERVER['PHP_SELF']); 
+  
+  function getNavClass($page_name, $current_page) {
+    if ($page_name == 'home' && ($current_page == 'index.php' || $current_page == '')) {
+      return "nav-link px-4 py-2 bg-[#A8D5BA] text-white font-bold shadow-sm rounded-lg transition-all duration-200";
+    }
+    if ($current_page == $page_name . '.php' || $current_page == $page_name) {
+      return "nav-link px-4 py-2 bg-[#A8D5BA] text-white font-bold shadow-sm rounded-lg transition-all duration-200";
+    }
+    return "nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200";
+  }
+
+  function getMobileNavClass($page_name, $current_page) {
+    if ($page_name == 'home' && ($current_page == 'index.php' || $current_page == '')) {
+      return "block px-6 py-3 bg-[#A8D5BA] text-white font-bold rounded-2xl transition-all";
+    }
+    if ($current_page == $page_name . '.php' || $current_page == $page_name) {
+      return "block px-6 py-3 bg-[#A8D5BA] text-white font-bold rounded-2xl transition-all";
+    }
+    return "block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all";
+  }
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -268,13 +288,13 @@
 
         <!-- Desktop Navigation -->
         <nav class="hidden lg:flex items-center space-x-1">
-          <a href="/" class="nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200">Home</a>
-          <a href="aboutus" class="nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200">About</a>
-          <a href="services" class="nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200">Services</a>
-          <a href="facilities" class="nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200">Facilities</a>
-          <a href="gallery" class="nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200">Gallery</a>
-          <a href="admission" class="nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200">Admission</a>
-          <a href="contact" class="nav-link px-4 py-2 text-[#333333] font-medium rounded-lg hover:bg-[#A8D5BA] hover:text-white transition-all duration-200">Contact</a>
+          <a href="/" class="<?php echo getNavClass('home', $current_page); ?>">Home</a>
+          <a href="aboutus" class="<?php echo getNavClass('aboutus', $current_page); ?>">About</a>
+          <a href="services" class="<?php echo getNavClass('services', $current_page); ?>">Services</a>
+          <a href="facilities" class="<?php echo getNavClass('facilities', $current_page); ?>">Facilities</a>
+          <a href="gallery" class="<?php echo getNavClass('gallery', $current_page); ?>">Gallery</a>
+          <a href="admission" class="<?php echo getNavClass('admission', $current_page); ?>">Admission</a>
+          <a href="contact" class="<?php echo getNavClass('contact', $current_page); ?>">Contact</a>
         </nav>
 
         <!-- CTA Buttons -->
@@ -307,13 +327,13 @@
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="lg:hidden bg-white border-t border-gray-100 shadow-xl">
       <div class="px-4 py-6 space-y-2">
-        <a href="/" class="block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all">Home</a>
-        <a href="aboutus" class="block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all">About</a>
-        <a href="services" class="block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all">Services</a>
-        <a href="facilities" class="block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all">Facilities</a>
-        <a href="gallery" class="block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all">Gallery</a>
-        <a href="admission" class="block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all">Admission</a>
-        <a href="contact" class="block px-6 py-3 text-[#333333] font-semibold rounded-2xl hover:bg-[#A8D5BA] hover:text-white transition-all">Contact</a>
+        <a href="/" class="<?php echo getMobileNavClass('home', $current_page); ?>">Home</a>
+        <a href="aboutus" class="<?php echo getMobileNavClass('aboutus', $current_page); ?>">About</a>
+        <a href="services" class="<?php echo getMobileNavClass('services', $current_page); ?>">Services</a>
+        <a href="facilities" class="<?php echo getMobileNavClass('facilities', $current_page); ?>">Facilities</a>
+        <a href="gallery" class="<?php echo getMobileNavClass('gallery', $current_page); ?>">Gallery</a>
+        <a href="admission" class="<?php echo getMobileNavClass('admission', $current_page); ?>">Admission</a>
+        <a href="contact" class="<?php echo getMobileNavClass('contact', $current_page); ?>">Contact</a>
         
         <div class="pt-6 border-t border-gray-100 flex flex-col space-y-4">
           <?php if ($current_page != '404.php'): ?>
@@ -334,6 +354,3 @@
       </div>
     </div>
   </header>
-
-  <!-- SPACER -->
-  <div class="h-16 md:h-20"></div>

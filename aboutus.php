@@ -5,7 +5,7 @@
 ?>
 
   <!-- Detailed Hero Section -->
-  <section class="relative min-h-[60vh] flex items-center pt-20 overflow-hidden">
+  <section class="relative min-h-[60vh] flex items-center pt-24 md:pt-32 overflow-hidden">
     <!-- Abstract Background Patterns -->
     <div class="absolute inset-0 -z-10">
       <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[#A8D5BA]/20 rounded-full blur-[120px] -mr-64 -mt-64"></div>
@@ -13,7 +13,7 @@
       <svg class="absolute top-1/4 left-10 text-[#A8D5BA]/10 w-24 h-24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
     </div>
 
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16 md:pb-24">
       <div class="grid lg:grid-cols-2 gap-12 items-center">
         <div class="reveal">
           <div class="inline-flex items-center px-4 py-2 bg-[#A8D5BA]/20 rounded-full mb-6 border border-[#A8D5BA]/30">
@@ -21,13 +21,13 @@
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#A8D5BA] opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2 w-2 bg-[#A8D5BA]"></span>
             </span>
-            <span class="text-sm font-semibold text-[#333333] tracking-wide uppercase">Premier Care Since 2019</span>
+            <span class="text-sm font-semibold text-[#333333] tracking-wide uppercase">Premier Care Since 2013</span>
           </div>
           <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-[#333333] mb-8 leading-[1.1]">
             Our Legacy is <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#A8D5BA] to-[#8bc4a3]">Compassion</span>
           </h1>
           <p class="text-xl text-gray-600 leading-relaxed max-w-xl mb-10">
-            We don't just provide medical care; we provide a family. Every resident at Debanganam is a cherished member of our growing community.
+            Debanganam Old Age Home was established with the mission to provide compassionate and professional care for senior citizens. Since 2013, we have been serving families by offering a homely and respectful environment.
           </p>
           <div class="flex flex-wrap gap-6">
             <div class="flex items-center space-x-3">
@@ -49,7 +49,7 @@
             <div class="absolute -top-10 -left-10 w-40 h-40 bg-[#A8D5BA] rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
             <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-[#E53935]/20 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob animation-delay-2000"></div>
             <div class="relative bg-white p-4 rounded-[2.5rem] shadow-2xl rotate-3">
-              <img src="img/img-1.jpeg" alt="Happy residents at Debanganam" class="rounded-[2rem] w-full h-[500px] object-cover">
+              <img src="img/img-8.jpeg" alt="Compassionate elderly care at Debanganam" class="rounded-[2rem] w-full h-[500px] object-cover">
             </div>
           </div>
         </div>
@@ -62,7 +62,7 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 bg-[#333333] rounded-[3rem] p-12 shadow-2xl reveal">
         <div class="text-center text-white border-r border-white/10 last:border-0">
-          <div class="text-5xl font-extrabold mb-2 text-[#A8D5BA] flex justify-center"><span class="counter" data-target="7">0</span>+</div>
+          <div class="text-5xl font-extrabold mb-2 text-[#A8D5BA] flex justify-center"><span class="counter" data-target="15">0</span></div>
           <p class="text-sm uppercase tracking-widest text-gray-400">Years of Excellence</p>
         </div>
         <div class="text-center text-white border-r border-white/10 last:border-0">
@@ -87,7 +87,7 @@
       <div class="grid lg:grid-cols-2 gap-20 items-center">
         <div class="reveal">
           <h2 class="text-4xl md:text-5xl font-bold text-[#333333] mb-10 leading-tight">
-            How We Started Our <br><span class="text-[#A8D5BA]">Mission in 2019</span>
+            How We Started Our <br><span class="text-[#A8D5BA]">Mission in 2013</span>
           </h2>
           <div class="space-y-8">
             <div class="flex gap-6">
@@ -96,7 +96,7 @@
               </div>
               <div>
                 <h4 class="text-xl font-bold text-[#333333] mb-2">The Inception</h4>
-                <p class="text-gray-600">In 2019, we realized that traditional care homes in Kolkata were often sterile and lacked the emotional warmth needed for aging beautifully. We set out to change that.</p>
+                <p class="text-gray-600">Established in 2013, we focus on trust, transparency, and personalized care. We understand that choosing an old age home is an emotional decision.</p>
               </div>
             </div>
             <div class="flex gap-6">
@@ -131,69 +131,6 @@
     </div>
   </section>
 
-  <!-- Leadership Section -->
-  <section class="py-24 md:py-32 bg-[#A8D5BA]/5">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-20 reveal">
-        <h2 class="text-4xl md:text-5xl font-bold text-[#333333] mb-6">Meet the <span class="text-[#A8D5BA]">Visionaries</span></h2>
-        <p class="text-lg text-gray-600 max-w-2xl mx-auto">The hearts and minds behind the care at Debanganam.</p>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-12">
-        <!-- Founder -->
-        <div class="reveal bg-white rounded-[3rem] overflow-hidden shadow-xl border border-gray-100 group">
-          <div class="relative overflow-hidden h-80">
-            <img src="img/img-5.jpeg" alt="Founder" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#333333]/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-              <div class="flex space-x-4">
-                <a href="#" class="text-white hover:text-[#A8D5BA] transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
-              </div>
-            </div>
-          </div>
-          <div class="p-8 text-center">
-            <h4 class="text-2xl font-bold text-[#333333] mb-1">Dr. S. K. Mukherjee</h4>
-            <p class="text-[#A8D5BA] font-semibold mb-4 uppercase tracking-widest text-xs">Managing Director</p>
-            <p class="text-gray-500 text-sm">"Our goal is to ensure that no senior in Kolkata ever feels lonely."</p>
-          </div>
-        </div>
-
-        <!-- Medical Head -->
-        <div class="reveal bg-white rounded-[3rem] overflow-hidden shadow-xl border border-gray-100 group" style="transition-delay: 0.2s;">
-          <div class="relative overflow-hidden h-80">
-            <img src="img/img-6.jpeg" alt="Medical Head" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#333333]/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-              <div class="flex space-x-4">
-                <a href="#" class="text-white hover:text-[#A8D5BA] transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
-              </div>
-            </div>
-          </div>
-          <div class="p-8 text-center">
-            <h4 class="text-2xl font-bold text-[#333333] mb-1">Dr. Ananya Roy</h4>
-            <p class="text-[#A8D5BA] font-semibold mb-4 uppercase tracking-widest text-xs">Head of Nursing</p>
-            <p class="text-gray-500 text-sm">"Medical care combined with a motherly touch is our secret."</p>
-          </div>
-        </div>
-
-        <!-- Operations -->
-        <div class="reveal bg-white rounded-[3rem] overflow-hidden shadow-xl border border-gray-100 group" style="transition-delay: 0.4s;">
-          <div class="relative overflow-hidden h-80">
-            <img src="img/img-7.jpeg" alt="Operations" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
-            <div class="absolute inset-0 bg-gradient-to-t from-[#333333]/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
-              <div class="flex space-x-4">
-                <a href="#" class="text-white hover:text-[#A8D5BA] transition-colors"><svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.238 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
-              </div>
-            </div>
-          </div>
-          <div class="p-8 text-center">
-            <h4 class="text-2xl font-bold text-[#333333] mb-1">Mr. Rahul Das</h4>
-            <p class="text-[#A8D5BA] font-semibold mb-4 uppercase tracking-widest text-xs">Operations Manager</p>
-            <p class="text-gray-500 text-sm">"Ensuring every facility is as comfortable as your own home."</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Quality of Life Section -->
   <section class="py-24 md:py-32 bg-white relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -201,7 +138,7 @@
         <div class="lg:w-1/2 reveal">
           <div class="relative">
             <div class="absolute -inset-4 bg-[#E53935]/5 rounded-[3rem] rotate-2"></div>
-            <img src="img/img2.jpeg" alt="Dining" class="relative rounded-[2.5rem] shadow-2xl">
+            <img src="img/img-9.jpeg" alt="Comprehensive care activities" class="relative rounded-[2.5rem] shadow-2xl">
           </div>
         </div>
         <div class="lg:w-1/2 reveal">

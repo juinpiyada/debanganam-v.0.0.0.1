@@ -5,12 +5,12 @@
 ?>
 
   <!-- Contact Hero Section -->
-  <section class="py-20 md:py-28 bg-white overflow-hidden">
+  <section class="pt-24 md:pt-32 pb-16 md:pb-24 bg-white overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-20 reveal">
         <div class="inline-block px-4 py-2 bg-[#A8D5BA]/20 text-[#333333] rounded-full text-sm font-bold mb-4 uppercase tracking-widest">Available 24/7</div>
         <h1 class="text-4xl md:text-6xl font-extrabold text-[#333333] mb-8">Contact <span class="text-[#A8D5BA]">Us</span></h1>
-        <p class="text-lg text-gray-600 max-w-2xl mx-auto">Have questions about our facilities or admission process? Reach out to our <strong>contact elderly care Kolkata</strong> team today.</p>
+        <p class="text-lg text-gray-600 max-w-2xl mx-auto">If you are looking for a trusted old age home in Sonarpur or Kolkata for your loved one, please feel free to contact us.</p>
       </div>
 
       <div class="grid lg:grid-cols-3 gap-10">
@@ -24,7 +24,7 @@
               <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
             </div>
             <h3 class="text-xl font-bold text-[#333333] mb-2">Our Location</h3>
-            <p class="text-gray-600 leading-relaxed">Sonarpur, Kolkata, West Bengal,<br>India - 700150</p>
+            <p class="text-gray-600 leading-relaxed">Bank Plot, Mission Pally,<br>Sonarpur, Kolkata,<br>West Bengal 700150</p>
           </div>
 
           <!-- Phone Card -->
@@ -53,15 +53,15 @@
         <div class="lg:col-span-2 reveal">
           <div class="bg-white p-10 rounded-[3rem] shadow-2xl border border-gray-50 h-full">
             <h2 class="text-3xl font-bold text-[#333333] mb-8">Send Us a <span class="text-[#A8D5BA]">Message</span></h2>
-            <form id="contact-page-form" class="space-y-6">
+            <form id="contact-page-form" class="space-y-6" onsubmit="event.preventDefault(); window.open('https://wa.me/917605869720?text=Hi, I have an inquiry. Name: ' + document.getElementById('c-name').value + ', Phone: ' + document.getElementById('c-phone').value + ', Message: ' + document.getElementById('c-msg').value, '_blank');">
               <div class="grid md:grid-cols-2 gap-6">
                 <div>
                   <label class="block text-sm font-bold text-[#333333] mb-2">Full Name</label>
-                  <input type="text" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:border-[#A8D5BA] focus:ring-4 focus:ring-[#A8D5BA]/10 outline-none transition-all" placeholder="Enter your name">
+                  <input type="text" id="c-name" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:border-[#A8D5BA] focus:ring-4 focus:ring-[#A8D5BA]/10 outline-none transition-all" placeholder="Enter your name">
                 </div>
                 <div>
                   <label class="block text-sm font-bold text-[#333333] mb-2">Phone Number</label>
-                  <input type="tel" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:border-[#A8D5BA] focus:ring-4 focus:ring-[#A8D5BA]/10 outline-none transition-all" placeholder="+91 XXXXX XXXXX">
+                  <input type="tel" id="c-phone" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:border-[#A8D5BA] focus:ring-4 focus:ring-[#A8D5BA]/10 outline-none transition-all" placeholder="+91 XXXXX XXXXX">
                 </div>
               </div>
               <div>
@@ -70,12 +70,13 @@
               </div>
               <div>
                 <label class="block text-sm font-bold text-[#333333] mb-2">Your Inquiry</label>
-                <textarea rows="5" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:border-[#A8D5BA] focus:ring-4 focus:ring-[#A8D5BA]/10 outline-none transition-all resize-none" placeholder="How can we help you?"></textarea>
+                <textarea id="c-msg" rows="5" required class="w-full px-6 py-4 rounded-2xl bg-gray-50 border border-gray-100 focus:border-[#A8D5BA] focus:ring-4 focus:ring-[#A8D5BA]/10 outline-none transition-all resize-none" placeholder="How can we help you?"></textarea>
               </div>
               <button type="submit" class="w-full py-5 bg-[#E53935] text-white font-bold rounded-2xl shadow-lg hover:scale-[1.02] active:scale-95 transition-all">
-                Submit Message
+                Send via WhatsApp
               </button>
             </form>
+            <p class="text-center text-sm text-gray-500 mt-6">We recommend visiting our home before final decision.</p>
           </div>
         </div>
 
